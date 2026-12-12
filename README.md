@@ -22,10 +22,3 @@
 cargo build --release
 # 产物：target/release/win-night-shift.exe
 ```
-
-`#![windows_subsystem = "windows"]` 已去掉控制台窗口。
-winui3 crate 从 git 拉取（crates.io 版本缺 UI_Xaml_Hosting 等 feature），首次构建较慢。
-
-应用/托盘图标已内嵌在仓库（`img/*.ico`），构建时自动打包进 exe。
-
-开发相关的内部机制（模块结构、CloudStore 读写策略、图标管线等）见 [AGENTS.md](AGENTS.md)。
